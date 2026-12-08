@@ -9,7 +9,7 @@ redirect_from:
 
 I am a fourth-year Ph.D. candidate in Artificial Intelligence at the [Faculty of Engineering and IT](https://eng.unimelb.edu.au/), [University of Melbourne](https://www.unimelb.edu.au/), where I am fortunate to be advised by [Dr. Feng Liu](https://fengliu90.github.io/index.html) and Dr. Liuhua Peng. I am a member of the [Trustworthy Machine Learning and Reasoning Group](https://github.com/tmlr-group) (TMLR, Melbourne).
 
-My research strengthens the statistical foundations of modern AI through hypothesis testing and trustworthy machine learning. I am especially interested in **data problems for large language models**, where I bring statistical guarantees to questions that are usually answered by heuristics:
+My research strengthens the statistical foundations of modern AI through hypothesis testing and trustworthy machine learning. I am especially interested in data problems for machine learning, deep learning and large language models, where I bring statistical guarantees to questions that are usually answered by heuristics:
 
 * **Data selection for LLM training.** Certified, selector-agnostic coreset selection for pre-training and instruction tuning, so that a small set of samples provably improves the fine-tuned model.
 * **Machine-generated text detection.** Anytime-valid sequential tests (e-values / betting) that detect LLM-generated content in online streams with strict false-positive control, even under domain shift.
