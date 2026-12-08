@@ -18,7 +18,7 @@ My research strengthens the statistical foundations of modern AI through hypothe
 
 I am currently on the job market for research scientist / applied scientist roles on data for large language models (data selection, data quality and evaluation, synthetic data, and content detection). *Please feel free to reach out for research, collaborations, or a casual chat.*
 
-[Email](mailto:xunyetian.ml@gmail.com) / [Google Scholar](https://scholar.google.com.au/citations?user=_Juz1AsAAAAJ&hl=en&oi=ao) / [GitHub](https://github.com/yeager20001118)
+[Email](mailto:xunyetian.ml@gmail.com) / [Google Scholar](https://scholar.google.com/citations?user=SJWc7p4AAAAJ&hl=en) / [GitHub](https://github.com/yeager20001118)
 
 # Selected Publications
 
@@ -39,7 +39,7 @@ I am currently on the job market for research scientist / applied scientist role
   *NeurIPS 2025* \| [[arXiv]](https://arxiv.org/abs/2510.11140)  
   Kernel aggregation does not automatically raise test power because learned kernels can be highly redundant. DUAL builds diversity into the aggregated U-statistic and jointly learns a diverse, powerful kernel set for both two-sample and independence testing.
 
-Other work covers certified data selection for LLM instruction tuning, benchmark contamination detection, uncertainty-aware adversarial detection, kernel closeness and relative similarity testing, and deep-kernel optimisation for two-sample tests (NeurIPS 2026, ICML 2026, UAI 2025, NeurIPS 2025, ADC 2023). The full list is on my [Google Scholar](https://scholar.google.com.au/citations?user=_Juz1AsAAAAJ&hl=en&oi=ao).
+Other work covers certified data selection for LLM instruction tuning, benchmark contamination detection, uncertainty-aware adversarial detection, kernel closeness and relative similarity testing, and deep-kernel optimisation for two-sample tests (NeurIPS 2026, ICML 2026, UAI 2025, NeurIPS 2025, ADC 2023). The full list is on my [Google Scholar](https://scholar.google.com/citations?user=SJWc7p4AAAAJ&hl=en).
 
 # Education
 
